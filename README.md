@@ -1,10 +1,4 @@
-![Ashier Charles / bestxby — From circuits to interfaces](./banner.svg)
-
-# Ashier Charles · @bestxby
-
-**From circuits to interfaces · 从电路到交互**
-
-我在中山大学学习，做过 STM32 嵌入式系统、计算机视觉、校园应用和科研工具。我喜欢把一个算法从纸面做到能演示、能验证的系统。
+# Ashier Charles
 
 I'm a student at Sun Yat-sen University. I build projects across embedded systems, computer vision, and interactive software, with a particular interest in signal processing and compute-in-memory.
 
@@ -32,10 +26,5 @@ I'm a student at Sun Yat-sen University. I build projects across embedded system
   探索怎样用聊天界面与 IDE 里的智能体交互。
 
 **Also on GitHub · 其他仓库：** [ResearchPilot](https://github.com/bestxby/academic_helper2) *(fork · 科研文献工具)* · [stats-visualization](https://github.com/bestxby/stats-visualization)
-
-## Current interests · 当前关注
-
-Signal processing, wavelets, FPGA, and analogue compute-in-memory.  
-近期在学小波变换和模拟存算一体，尤其关注器件噪声与量化怎样影响信号重建。
 
 [Browse all public repositories · 浏览全部公开仓库](https://github.com/bestxby?tab=repositories)
